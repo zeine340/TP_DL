@@ -8,19 +8,20 @@ tf.random.set_seed(42)
 np.random.seed(42)
 
 # Exercise 1
-t_torch = torch.zeros((3, 4))
-t_tf = tf.zeros((3, 4))
+matrice_de_zeros_torch = torch.zeros((3, 4))
+matrice_de_zeros_tf = tf.zeros((3, 4))
 
-i_torch = torch.eye(5)
-i_tf = tf.eye(5)
+matrice_identite_torch = torch.eye(5)
+matrice_identite_tf = tf.eye(5)
 
-r_torch = torch.randn((2, 3, 3))
-r_tf = tf.random.normal((2, 3, 3))
+matrice_aleatoire_torch = torch.randn((2, 3, 3))
+matrice_aleatoire_tf = tf.random.normal((2, 3, 3))
 
-print("Random Torch:", r_torch[0, 0, 0].item())
-print("Random TF:", r_tf[0, 0, 0].numpy())
+# print("Random Torch:", matrice_aleatoire_torch[0, 0, 0].item())
+# print("Random TF:", matrice_aleatoire_tf[0, 0, 0].numpy())
 
-# Exercise 2
+
+# # Exercise 2
 arr = np.arange(1, 13).reshape(3, 4)
 
 torch_tensor = torch.from_numpy(arr).float()

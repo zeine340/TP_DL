@@ -1,6 +1,15 @@
 # TP3 – Ingénierie Deep Learning
 PyTorch vs TensorFlow
 
+at the time of development of this project tensorflow only supports 
+up to python 3.12
+
+Please make sure that you have a compatible python version
+
+
+
+
+
 ## Execution
 ```
 pip install -r requirements.txt
